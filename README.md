@@ -29,8 +29,6 @@ I came to data engineering through two software engineering internships at Fidel
 
 ## Projects
 
-- **[Clinical Metrics Orchestrator](https://github.com/notWizzy/clinical-metrics-orchestrator):** Built a Docker Compose pipeline to learn Airflow and dbt. Airflow orchestrates PySpark ingestion into PostgreSQL, then dbt cleans and aggregates the data. I verified the row counts directly in PostgreSQL: 500,515 synthetic patient rows in bronze and 475,305 in silver after deduplication and null filtering.
-- **[Errex](https://github.com/notWizzy/errex):** Built a Go CLI called `wtf` that captures a failing command's error output and uses a local model through Ollama to explain what happened, why it happened, and what to try next.
 - **[Connect Four AI](https://github.com/notWizzy/connect-four):** Built a Python and Tkinter game that lets you compare Minimax and Alpha-Beta Pruning by changing the search depth and tracking compute time and nodes explored.
 
 ## Tech I use
