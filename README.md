@@ -34,7 +34,7 @@ I came to data engineering through two software engineering internships at Fidel
 ## Tech I use
 
 - **Data engineering:** Python, SQL, PySpark, Azure Databricks, Delta Lake, Azure Data Factory, Lakeflow Connect, Oracle GoldenGate, Striim Cloud, Monte Carlo
-- **Personal projects:** Airflow, dbt, PostgreSQL, Docker, Go, Ollama
+- **Personal projects:** Python, Tkinter
 - **Earlier work:** Angular, TypeScript, LaunchDarkly, Postman, Neo4j
 
 ## Education
